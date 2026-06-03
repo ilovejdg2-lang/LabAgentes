@@ -1,0 +1,14 @@
+node_modules/
+dist/
+public/_redirects
+*_redirects
+.env
+.env.*
+.env.example
+.env.local
+.env.production
+.netlify/
+*.log
+run-*.out
+run-*.txt
+*.out
